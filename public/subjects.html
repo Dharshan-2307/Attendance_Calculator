@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subjects - Attendance Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Spinner -->
+  <div id="loading-spinner" class="loading-spinner">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Navbar Placeholder -->
+  <nav id="navbar"></nav>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Page Header -->
+    <div class="page-header">
+      <h1 class="page-title">Subjects</h1>
+    </div>
+
+    <!-- Add Subject Form -->
+    <div class="section">
+      <h2 class="section-title">Add New Subject</h2>
+      <form id="add-subject-form" class="card">
+        <div class="form-group">
+          <label for="subject-name-input">Subject Name</label>
+          <input
+            type="text"
+            id="subject-name-input"
+            class="form-control"
+            placeholder="e.g., Mathematics"
+            required
+            autocomplete="off"
+          >
+        </div>
+        <button type="submit" class="btn btn-primary">Add Subject</button>
+      </form>
+    </div>
+
+    <!-- Subject Cards Grid -->
+    <div class="section">
+      <h2 class="section-title">Your Subjects</h2>
+      <div id="subjects-grid" class="card-grid">
+        <div class="empty-state">
+          <p>No subjects yet. Add your first subject above!</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Toast Container -->
+  <div id="toast-container"></div>
+
+  <!-- Firebase SDK 10.x compat -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+  <!-- App Scripts -->
+  <script src="js/firebase-config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/subjects.js"></script>
+</body>
+</html>

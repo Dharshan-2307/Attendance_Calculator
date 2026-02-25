@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance - Attendance Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Spinner -->
+  <div id="loading-spinner" class="loading-spinner">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Navbar Placeholder -->
+  <nav id="navbar"></nav>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Page Header -->
+    <div class="page-header">
+      <h1 class="page-title">Attendance</h1>
+      <p class="page-subtitle">Mark and manage your attendance records</p>
+    </div>
+
+    <!-- Mark Attendance Section -->
+    <div class="section">
+      <h2 class="section-title">Mark Attendance</h2>
+      <div class="card">
+        <div class="form-group">
+          <label for="subject-select">Subject</label>
+          <select id="subject-select" class="form-control" aria-label="Select subject">
+            <option value="">-- Select a subject --</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="attendance-date">Date</label>
+          <input type="date" id="attendance-date" class="form-control" aria-label="Select date">
+        </div>
+        <div class="attendance-actions">
+          <button class="btn btn-present" id="btn-mark-present" aria-label="Mark as present">✅ Present</button>
+          <button class="btn btn-absent" id="btn-mark-absent" aria-label="Mark as absent">❌ Absent</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Attendance History Section -->
+    <div class="section">
+      <h2 class="section-title">Attendance History</h2>
+      <div id="history-container">
+        <div class="empty-state">
+          <p>Select a subject to view attendance history.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Toast Container -->
+  <div id="toast-container"></div>
+
+  <!-- Firebase SDK 10.x compat -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+  <!-- App Scripts -->
+  <script src="js/firebase-config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/attendance.js"></script>
+</body>
+</html>
